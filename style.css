@@ -1,0 +1,19 @@
+/* Style untuk halaman Hello World */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  color: #333;
+  text-align: center;
+  margin: 0;
+  padding: 50px;
+}
+
+h1 {
+  color: #2c7be5;
+  font-size: 3rem;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
